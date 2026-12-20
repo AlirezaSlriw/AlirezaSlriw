@@ -53,7 +53,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-AlirezaSlriw-3A322A?style=for-the-badge&labelColor=2A241E&logo=github&logoColor=EADFC8)](https://github.com/AlirezaSlriw)
 [![Telegram](https://img.shields.io/badge/Telegram-%40Alireza__Slriw-3A322A?style=for-the-badge&labelColor=2A241E&logo=telegram&logoColor=EADFC8)](https://t.me/Alireza_Slriw)
-[![Email](https://img.shields.io/badge/Email-Say%20hi-3A322A?style=for-the-badge&labelColor=2A241E&logo=gmail&logoColor=EADFC8)](mailto:YOUR-UNI-EMAIL@university.edu)
+[![Email](https://img.shields.io/badge/Email-Say%20hi-3A322A?style=for-the-badge&labelColor=2A241E&logo=gmail&logoColor=EADFC8)](mailto:salari.alireza@mail.um.ac.ir)
 
 </div>
 
